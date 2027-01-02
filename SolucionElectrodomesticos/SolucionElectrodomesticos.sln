@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Electrodomesticos.API", "Electrodomesticos.API\Electrodomesticos.API.csproj", "{EA088C15-83F8-405D-9311-79ED8BB3525E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Electrodomesticos.MVC", "Electrodomesticos.MVC\Electrodomesticos.MVC.csproj", "{CAFF603F-44EB-4CD4-8F85-FB856FD84BE2}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EA088C15-83F8-405D-9311-79ED8BB3525E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA088C15-83F8-405D-9311-79ED8BB3525E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA088C15-83F8-405D-9311-79ED8BB3525E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA088C15-83F8-405D-9311-79ED8BB3525E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CAFF603F-44EB-4CD4-8F85-FB856FD84BE2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CAFF603F-44EB-4CD4-8F85-FB856FD84BE2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CAFF603F-44EB-4CD4-8F85-FB856FD84BE2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CAFF603F-44EB-4CD4-8F85-FB856FD84BE2}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {028B1449-A88F-431D-970B-8B9A2BC5CC8B}
+	EndGlobalSection
+EndGlobal
