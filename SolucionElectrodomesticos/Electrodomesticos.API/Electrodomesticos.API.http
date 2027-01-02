@@ -1,0 +1,6 @@
+@Electrodomesticos.API_HostAddress = http://localhost:5242
+
+GET {{Electrodomesticos.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
